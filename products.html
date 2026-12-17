@@ -10,10 +10,10 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
         rel="stylesheet">
     <link rel="icon" type="image/png" href="images/logo-badge.png">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261217-r20">
 </head>
 
 <body>
@@ -29,21 +29,210 @@
         </div>
     </div>
 
-    <!-- ===== HEADER / NAVIGATION ===== -->
-    <header class="header" id="header">
+    <!-- ===== OBSIDIAN-CRIMSON EMIVAULT-STYLE HEADER ===== -->
+    <header class="header saas-header" id="header">
         <nav class="nav container">
-            <a href="index.html" class="nav__logo" id="nav-logo" aria-label="Red Cat Technology Home">
-                <img src="images/logo.png" alt="Red Cat Technology" class="nav__logo-img">
+            <a href="index.html" class="nav__logo" id="nav-logo" aria-label="RedCat Technologies Home">
+                <img src="images/logo-white.png" alt="RedCat Technologies" class="nav__logo-img">
             </a>
 
             <ul class="nav__menu" id="nav-menu">
                 <li class="nav__item"><a href="index.html#home" class="nav__link">Home</a></li>
+
+                <!-- Products Mega-Menu -->
+                <li class="nav__item nav__item--mega">
+                    <button type="button" class="saas-mega-trigger active" aria-expanded="false">
+                        <span>Products</span>
+                        <svg class="saas-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="saas-mega-menu">
+                        <div class="saas-mega-grid">
+                            <div>
+                                <div class="saas-mega-col-title">PLATFORM &amp; SOFTWARE</div>
+                                <div class="saas-mega-list">
+                                    <a href="#safe-ur-fin-card" class="saas-mega-item">
+                                        <span class="saas-mega-item__icon">
+                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="2">
+                                                <rect x="3" y="11" width="18" height="11" rx="2" />
+                                                <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                                            </svg>
+                                        </span>
+                                        <span>
+                                            <span class="saas-mega-item__title">Safe uR Fin Locker</span>
+                                            <span class="saas-mega-item__sub">24+ remote controls &amp; GPS vault</span>
+                                        </span>
+                                    </a>
+                                    <a href="#rc-billing-card" class="saas-mega-item">
+                                        <span class="saas-mega-item__icon">
+                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="2">
+                                                <rect x="5" y="2" width="14" height="20" rx="2" />
+                                                <line x1="9" y1="7" x2="15" y2="7" />
+                                                <line x1="9" y1="11" x2="15" y2="11" />
+                                            </svg>
+                                        </span>
+                                        <span>
+                                            <span class="saas-mega-item__title">RC Billing POS</span>
+                                            <span class="saas-mega-item__sub">Smart GST billing &amp; thermal
+                                                print</span>
+                                        </span>
+                                    </a>
+                                    <a href="index.html#dpc-security" class="saas-mega-item">
+                                        <span class="saas-mega-item__icon">
+                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="2">
+                                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                            </svg>
+                                        </span>
+                                        <span>
+                                            <span class="saas-mega-item__title">How EMI Lock Works</span>
+                                            <span class="saas-mega-item__sub">Google DPC, not Accessibility hacks</span>
+                                        </span>
+                                    </a>
+                                    <a href="index.html#app-screens" class="saas-mega-item">
+                                        <span class="saas-mega-item__icon">
+                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+                                                stroke="currentColor" stroke-width="2">
+                                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                                <line x1="8" y1="21" x2="16" y2="21" />
+                                                <line x1="12" y1="17" x2="12" y2="21" />
+                                            </svg>
+                                        </span>
+                                        <span>
+                                            <span class="saas-mega-item__title">Inside App Screens</span>
+                                            <span class="saas-mega-item__sub">Interactive Retailer &amp; POS
+                                                preview</span>
+                                        </span>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div>
+                                <div class="saas-mega-col-title">HARDWARE &amp; CATALOG</div>
+                                <div class="saas-mega-list">
+                                    <a href="#all-products" class="saas-mega-text-link">All 7 Products Catalog</a>
+                                    <a href="#hardware-mobiles-card" class="saas-mega-text-link">Refurbished Mobiles
+                                        (42-Pt QC)</a>
+                                    <a href="#hardware-audio-card" class="saas-mega-text-link">True Wireless Earbuds
+                                        (ANC)</a>
+                                    <a href="#hardware-headphones-card" class="saas-mega-text-link">Studio
+                                        Headphones</a>
+                                    <a href="#hardware-speakers-card" class="saas-mega-text-link">Portable Speakers</a>
+                                    <a href="#hardware-watches-card" class="saas-mega-text-link">AMOLED Smart
+                                        Watches</a>
+                                    <a href="#bell-knock-btn-products" class="saas-mega-text-link">Custom Software
+                                        Studio</a>
+                                </div>
+                            </div>
+
+                            <div class="saas-mega-feature-card">
+                                <div class="saas-mega-phones">
+                                    <img src="images/safe-ur-fin-home.jpg" alt="Safe uR Fin App" loading="lazy">
+                                    <img src="images/rc-billing-overview.png" alt="RC Billing App" loading="lazy">
+                                </div>
+                                <div>
+                                    <div class="saas-mega-feature-title">RedCat Android Suite</div>
+                                    <div class="saas-mega-feature-sub">Android 7.0+ &bull; Live on Google Play</div>
+                                    <a href="#all-products" class="saas-mega-feature-cta">Browse Lineup &rarr;</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
+                <!-- Solutions Mega-Menu -->
+                <li class="nav__item nav__item--mega">
+                    <button type="button" class="saas-mega-trigger" aria-expanded="false">
+                        <span>Solutions</span>
+                        <svg class="saas-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2.5">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </button>
+                    <div class="saas-mega-menu saas-mega-menu--compact">
+                        <div class="saas-mega-grid saas-mega-grid--2">
+                            <div>
+                                <div class="saas-mega-col-title">BUSINESS VERTICALS</div>
+                                <div class="saas-mega-list">
+                                    <a href="index.html#safe-ur-fin-showcase" class="saas-mega-text-link">Safe uR Fin
+                                        Retailer App</a>
+                                    <a href="index.html#saas-capabilities" class="saas-mega-text-link">Enterprise
+                                        Control Features</a>
+                                    <a href="index.html#dpc-security" class="saas-mega-text-link">Device Owner DPC
+                                        Architecture</a>
+                                    <a href="#bell-knock-btn-products" class="saas-mega-text-link">Doorbell Custom
+                                        Build</a>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="saas-mega-col-title">REDCAT COMPANY</div>
+                                <div class="saas-mega-list">
+                                    <a href="about.html#our-story" class="saas-mega-text-link">Our Story &amp;
+                                        Metrics</a>
+                                    <a href="about.html#ecosystem" class="saas-mega-text-link">Integrated Product
+                                        Ecosystem</a>
+                                    <a href="about.html#codev-engine" class="saas-mega-text-link">Co-Development
+                                        Engine</a>
+                                    <a href="about.html#leadership" class="saas-mega-text-link">Executive Leadership
+                                        Team</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+
                 <li class="nav__item"><a href="about.html" class="nav__link">About Us</a></li>
-                <li class="nav__item"><a href="products.html" class="nav__link active">Products</a></li>
                 <li class="nav__item"><a href="about.html#leadership" class="nav__link"
                         id="nav-management">Management</a></li>
-                <li class="nav__item"><a href="index.html#contact" class="nav__link nav__link--cta">Contact Us</a></li>
+                <li class="nav__item"><a href="privacy-policy.html" class="nav__link">Privacy</a></li>
+
+                <!-- Mobile Drawer Actions -->
+                <li class="saas-mobile-cta">
+                    <a href="https://play.google.com/store/apps/details?id=com.safeurfin.app&amp;hl=en_IN"
+                        target="_blank" rel="noopener noreferrer" class="saas-app-btn">Get Safe uR Fin (Play Store)</a>
+                    <a href="https://play.google.com/store/apps/details?id=com.redcatbillingapp&amp;hl=en_IN"
+                        target="_blank" rel="noopener noreferrer" class="saas-app-btn">Get RC Billing (Play Store)</a>
+                    <a href="index.html#contact" class="saas-partner-cta">Partner With Us &rarr;</a>
+                </li>
             </ul>
+
+            <!-- Right Desktop Action Pills -->
+            <div class="saas-header-actions">
+                <div class="saas-app-dropdown" id="saas-app-dropdown">
+                    <button type="button" class="saas-app-btn" id="saas-app-btn" aria-expanded="false">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                        <span>Get the App</span>
+                    </button>
+                    <div class="saas-app-popover">
+                        <a href="https://play.google.com/store/apps/details?id=com.safeurfin.app&amp;hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="saas-app-link">
+                            <img src="images/safe-ur-fin-logo.png" alt="Safe uR Fin">
+                            <span>
+                                <strong>Safe uR Fin</strong>
+                                <span>EMI Security &bull; Google Play</span>
+                            </span>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.redcatbillingapp&amp;hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="saas-app-link">
+                            <img src="images/rc-billing-logo.png" alt="RC Billing">
+                            <span>
+                                <strong>RC Billing POS</strong>
+                                <span>Smart Billing &bull; Google Play</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+                <a href="index.html#contact" class="saas-partner-cta">Partner With Us</a>
+            </div>
 
             <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation">
                 <span></span>
@@ -53,185 +242,122 @@
         </nav>
     </header>
 
-    <!-- ===== COMPACT PAGE HERO & PREMIUM QUICK SHORTCUTS ===== -->
-    <section class="page-hero-compact bg-cyber-net" id="products-hero">
-        <div class="hero-ambient-orb hero-ambient-orb--1"></div>
-        <div class="hero-ambient-orb hero-ambient-orb--2"></div>
-        <div class="hero-ambient-grid-overlay"></div>
+    <!-- ===== ARCHITECTURAL SPLIT CATALOG HERO ===== -->
+    <section class="saas-hero catalog-split-hero" id="products-hero">
         <div class="container" style="max-width: var(--container-max); width: 100%; position: relative; z-index: 2;">
-            <div class="tech-section-header" style="margin-bottom: 24px;">
-                <div class="tech-mono-badge ultra-hero-badge">
-                    <span class="live-status-dot"></span>
-                    <span class="badge-text">// COMPLETE ENTERPRISE CATALOG</span>
-                    <span class="badge-sub-pill">v3.4 LIVE</span>
-                </div>
-                <h1 class="tech-section-header__title">Software &amp; <span class="gradient-text-ultra">Hardware
-                        Products</span></h1>
-                <div class="section-header__line-ultra">
-                    <span class="line-spark"></span>
-                </div>
-                <p class="tech-section-header__desc">
-                    Explore our intelligent software suites (<span class="hero-highlight hero-highlight--software">RC
-                        Billing</span>, <span class="hero-highlight hero-highlight--software">Safe uR Fin</span>)
-                    alongside certified refurbished smartphones and audio tech. Tested across <strong
-                        class="hero-highlight hero-highlight--hardware">42 quality points</strong> and backed by 24/7
-                    dedicated assistance.
-                </p>
-            </div>
-
-            <!-- Premium Quick Jump Shortcuts Bar -->
-            <div class="products-quick-shortcuts ultra-shortcuts-console" aria-label="Quick product shortcuts">
-                <div class="shortcuts-label-pod">
-                    <div class="effect-icon-pod effect-icon-pod--flash">
-                        <svg class="effect-icon-pod__svg" viewBox="0 0 24 24" fill="none">
-                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" fill="url(#flashGrad)" stroke="#ef4444"
-                                stroke-width="1.2" stroke-linejoin="round" />
-                            <defs>
-                                <linearGradient id="flashGrad" x1="3" y1="2" x2="21" y2="22"
-                                    gradientUnits="userSpaceOnUse">
-                                    <stop stop-color="#f87171" />
-                                    <stop offset="1" stop-color="#dc143c" />
-                                </linearGradient>
-                            </defs>
-                        </svg>
+            <div class="catalog-hero-layout">
+                <!-- Left: Editorial Typography & Direct Actions -->
+                <div>
+                    <div
+                        style="font-family: var(--font-mono); font-size: 0.74rem; color: #fda4af; letter-spacing: 0.08em; margin-bottom: 16px;">
+                        <a href="index.html" style="color: #cbd5e1; text-decoration: none;">Home</a>
+                        <span style="margin: 0 8px; opacity: 0.5;">/</span>
+                        <span>Products &amp; Solutions</span>
                     </div>
-                    <span class="shortcuts-label">QUICK SHORTCUTS</span>
+
+                    <div class="saas-hero__pill" style="margin-bottom: 18px;">
+                        <span class="saas-hero__pill-dot"></span>
+                        <span>// REDCAT PRODUCT SUITE &bull; SOFTWARE &amp; HARDWARE</span>
+                    </div>
+
+                    <h1 class="saas-hero__title" style="font-size: clamp(2.25rem, 4.5vw, 3.85rem);">
+                        Software &amp; Hardware,<br>
+                        <span class="serif-italic hero-italic-glow">Engineered to Scale.</span>
+                    </h1>
+
+                    <p class="saas-hero__desc" style="margin-bottom: 24px;">
+                        From Google Play Android apps (<strong>RC Billing</strong> smart POS &amp;
+                        <strong>Safe uR Fin</strong> Device Owner EMI protection) to <strong>42-Point QC</strong>
+                        certified smartphones, ANC earbuds, and wearables &mdash; built for modern retail counters.
+                    </p>
+
+                    <div class="saas-hero__cta-row" style="margin-bottom: 18px;">
+                        <a href="#all-products" class="btn btn--crimson-glow">
+                            <span>Explore Lineup</span>
+                            <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                                <path d="M10 4V16M10 16L5 11M10 16L15 11" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/917003482511?text=Hello%20RedCat%20Team%2C%20I%20would%20like%20a%20live%20product%20demo"
+                            target="_blank" rel="noopener noreferrer" class="btn btn--dark-glass">
+                            <span>Book Live Demo</span>
+                        </a>
+                    </div>
                 </div>
-                <div class="shortcuts-scroll-track" id="shortcuts-track">
-                    <button type="button" class="shortcut-pill active" data-target="all">
-                        <span class="pill-icon-pod pill-icon-pod--all">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <rect x="2.5" y="2.5" width="6" height="6" rx="1.5" fill="currentColor"
-                                    fill-opacity="0.9" />
-                                <rect x="11.5" y="2.5" width="6" height="6" rx="1.5" fill="currentColor"
-                                    fill-opacity="0.6" />
-                                <rect x="2.5" y="11.5" width="6" height="6" rx="1.5" fill="currentColor"
-                                    fill-opacity="0.6" />
-                                <rect x="11.5" y="11.5" width="6" height="6" rx="1.5" fill="currentColor"
-                                    fill-opacity="0.9" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">All Products</span>
-                        <span class="shortcut-pill__badge">7</span>
-                    </button>
-                    <button type="button" class="shortcut-pill" data-target="rc-billing-card">
-                        <span class="pill-icon-pod pill-icon-pod--billing">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <rect x="3.5" y="2" width="13" height="16" rx="2" stroke="currentColor"
-                                    stroke-width="1.5" />
-                                <path d="M6.5 6H13.5M6.5 9H13.5M6.5 12H10" stroke="currentColor" stroke-width="1.5"
-                                    stroke-linecap="round" />
-                                <circle cx="13" cy="13" r="1.8" fill="#10b981" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">RC Billing</span>
-                        <span class="shortcut-pill__tag tag--pos">POS 3.0</span>
-                    </button>
-                    <button type="button" class="shortcut-pill" data-target="safe-ur-fin-card">
-                        <span class="pill-icon-pod pill-icon-pod--vault">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <path d="M10 2L3.5 5.5V9.5C3.5 14 6.5 17 10 18.5C13.5 17 16.5 14 16.5 9.5V5.5L10 2Z"
-                                    stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-                                <circle cx="10" cy="10" r="1.8" fill="currentColor" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">Safe uR Fin</span>
-                        <span class="shortcut-pill__tag tag--vault">VAULT</span>
-                    </button>
-                    <button type="button" class="shortcut-pill" data-target="hardware-mobiles-card">
-                        <span class="pill-icon-pod pill-icon-pod--mobile">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <rect x="5.5" y="2" width="9" height="16" rx="2" stroke="currentColor"
-                                    stroke-width="1.5" />
-                                <line x1="8" y1="15" x2="12" y2="15" stroke="currentColor" stroke-width="1.5"
-                                    stroke-linecap="round" />
-                                <circle cx="10" cy="4.5" r="0.8" fill="currentColor" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">Refurbished Mobiles</span>
-                        <span class="shortcut-pill__tag tag--grade">42-PT QC</span>
-                    </button>
-                    <button type="button" class="shortcut-pill" data-target="hardware-audio-card">
-                        <span class="pill-icon-pod pill-icon-pod--audio">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <path d="M3.5 10.5V9C3.5 5.4 6.4 2.5 10 2.5C13.6 2.5 16.5 5.4 16.5 9V10.5"
-                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                                <rect x="2.5" y="10" width="3" height="6" rx="1.5" fill="currentColor" />
-                                <rect x="14.5" y="10" width="3" height="6" rx="1.5" fill="currentColor" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">Audio Gadgets</span>
-                        <span class="shortcut-pill__tag tag--audio">HI-RES</span>
-                    </button>
-                    <button type="button" class="shortcut-pill" data-target="bell-knock-btn-products">
-                        <span class="pill-icon-pod pill-icon-pod--ai">
-                            <svg viewBox="0 0 20 20" fill="none" class="pill-svg">
-                                <path d="M10 2C7.5 2 6 3.8 6 6V9L4 12V13H16V12L14 9V6C14 3.8 12.5 2 10 2Z"
-                                    stroke="currentColor" stroke-width="1.5" />
-                                <path d="M8.5 15C8.8 16 9.3 16.5 10 16.5C10.7 16.5 11.2 16 11.5 15"
-                                    stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
-                            </svg>
-                        </span>
-                        <span class="shortcut-pill__title">Custom Software</span>
-                        <span class="shortcut-pill__tag tag--ai">AI READY</span>
-                    </button>
+
+                <!-- Right: 2x2 Frosted Glass Ecosystem Matrix -->
+                <div class="catalog-hero-matrix">
+                    <a href="#rc-billing-card" class="catalog-matrix-tile">
+                        <span class="catalog-matrix-tile__num">01 // SOFTWARE</span>
+                        <span class="catalog-matrix-tile__title">RC Billing POS</span>
+                        <span class="catalog-matrix-tile__sub">GST bills, WhatsApp invoices &amp; thermal print on
+                            Android</span>
+                    </a>
+                    <a href="#safe-ur-fin-card" class="catalog-matrix-tile">
+                        <span class="catalog-matrix-tile__num">02 // EMI SECURITY</span>
+                        <span class="catalog-matrix-tile__title">Safe uR Fin DPC</span>
+                        <span class="catalog-matrix-tile__sub">24+ remote lock controls, GPS &amp; offline SMS
+                            commands</span>
+                    </a>
+                    <a href="#hardware-mobiles-card" class="catalog-matrix-tile">
+                        <span class="catalog-matrix-tile__num">03 // HARDWARE</span>
+                        <span class="catalog-matrix-tile__title">42-Point QC Tech</span>
+                        <span class="catalog-matrix-tile__sub">Certified refurbished phones, ANC audio &amp; AMOLED
+                            watches</span>
+                    </a>
+                    <a href="#bell-knock-btn-products" class="catalog-matrix-tile">
+                        <span class="catalog-matrix-tile__num">04 // CUSTOM STUDIO</span>
+                        <span class="catalog-matrix-tile__title">24/7 Direct Build</span>
+                        <span class="catalog-matrix-tile__sub">Ring our studio doorbell on +91-7003482511 for custom
+                            builds</span>
+                    </a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===== ALL PRODUCTS ===== -->
-    <section class="section" id="all-products" style="padding-top: 24px;">
+    <!-- ===== UNIFIED COMMAND BAR (FILTER TABS + QUICK JUMP) ===== -->
+    <div class="catalog-command-bar" role="navigation" aria-label="Catalog filters and quick shortcuts">
         <div class="container" style="max-width: var(--container-max); width: 100%;">
+            <div class="catalog-command-inner">
+                <!-- Category Filter Tabs -->
+                <div class="product-category-nav ultra-category-dock">
+                    <button type="button" class="category-tab-btn active" data-filter="all">
+                        <span class="tab-btn-title">All Products</span>
+                        <span class="category-tab-btn__count">7</span>
+                    </button>
+                    <button type="button" class="category-tab-btn" data-filter="software">
+                        <span class="tab-btn-title">Software Suites</span>
+                        <span class="category-tab-btn__count">2</span>
+                    </button>
+                    <button type="button" class="category-tab-btn" data-filter="hardware">
+                        <span class="tab-btn-title">Hardware Lineup</span>
+                        <span class="category-tab-btn__count">5</span>
+                    </button>
+                </div>
 
-            <!-- Category Filter Tabs: Software vs Hardware -->
-            <div class="product-category-nav ultra-category-dock" style="margin-bottom: 32px;">
-                <button type="button" class="category-tab-btn active" data-filter="all">
-                    <span class="tab-icon-pod tab-icon-pod--all">
-                        <svg viewBox="0 0 20 20" fill="none" class="tab-icon-svg">
-                            <rect x="3" y="3" width="5.5" height="5.5" rx="1.2" fill="currentColor" />
-                            <rect x="11.5" y="3" width="5.5" height="5.5" rx="1.2" fill="currentColor"
-                                fill-opacity="0.6" />
-                            <rect x="3" y="11.5" width="5.5" height="5.5" rx="1.2" fill="currentColor"
-                                fill-opacity="0.6" />
-                            <rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.2" fill="currentColor" />
-                        </svg>
-                    </span>
-                    <span class="tab-btn-title">All Products</span>
-                    <span class="category-tab-btn__count">7</span>
-                </button>
-                <button type="button" class="category-tab-btn" data-filter="software">
-                    <span class="tab-icon-pod tab-icon-pod--software">
-                        <svg viewBox="0 0 20 20" fill="none" class="tab-icon-svg">
-                            <rect x="2.5" y="3.5" width="15" height="10" rx="1.8" stroke="currentColor"
-                                stroke-width="1.5" />
-                            <path d="M6.5 7.5L5 9L6.5 10.5M13.5 7.5L15 9L13.5 10.5M11 6.5L9 11.5" stroke="currentColor"
-                                stroke-width="1.2" stroke-linecap="round" />
-                            <path d="M6 16.5H14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                        </svg>
-                    </span>
-                    <span class="tab-btn-title">Software Solutions</span>
-                    <span class="category-tab-btn__count">2</span>
-                </button>
-                <button type="button" class="category-tab-btn" data-filter="hardware">
-                    <span class="tab-icon-pod tab-icon-pod--hardware">
-                        <svg viewBox="0 0 20 20" fill="none" class="tab-icon-svg">
-                            <rect x="3" y="3.5" width="8.5" height="13" rx="1.5" stroke="currentColor"
-                                stroke-width="1.5" />
-                            <rect x="13.5" y="7.5" width="4" height="9" rx="1" stroke="currentColor"
-                                stroke-width="1.3" />
-                            <circle cx="7.2" cy="13.5" r="0.75" fill="currentColor" />
-                        </svg>
-                    </span>
-                    <span class="tab-btn-title">Hardware Ecosystem</span>
-                    <span class="category-tab-btn__count">5</span>
-                </button>
+                <!-- Quick Jump Pills -->
+                <div class="shortcuts-scroll-track" id="shortcuts-track">
+                    <button type="button" class="shortcut-pill active" data-target="all">All</button>
+                    <button type="button" class="shortcut-pill" data-target="rc-billing-card">RC Billing</button>
+                    <button type="button" class="shortcut-pill" data-target="safe-ur-fin-card">Safe uR Fin</button>
+                    <button type="button" class="shortcut-pill" data-target="hardware-mobiles-card">Mobiles</button>
+                    <button type="button" class="shortcut-pill" data-target="hardware-audio-card">Audio</button>
+                    <button type="button" class="shortcut-pill" data-target="bell-knock-btn-products">Custom
+                        Studio</button>
+                </div>
             </div>
+        </div>
+    </div>
 
-            <div class="products-grid products-grid--detailed">
+    <!-- ===== ARCHITECTURAL PRODUCT SHOWCASE SECTION ===== -->
+    <section class="section catalog-arch-section" id="all-products">
+        <div class="container" style="max-width: var(--container-max); width: 100%;">
+            <div class="products-grid catalog-arch-grid">
 
-                <!-- Product 1: RC Billing (SOFTWARE) -->
-                <div class="product-card detailed-card" id="rc-billing-card" data-category="software">
+                <!-- 01: RC Billing — Full-Width Horizontal Split Showcase -->
+                <div class="product-card detailed-card arch-showcase" id="rc-billing-card" data-category="software">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide carousel__slide--logo active">
@@ -279,92 +405,95 @@
                             </svg>
                         </button>
                     </div>
+
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--software">SOFTWARE</span>
-                                <span class="product-card__badge product-card__badge--launch">Smart Saloon Billing Management App</span>
+                        <div class="arch-eyebrow-row">
+                            <span class="arch-num-pill">01 // SOFTWARE FLAGSHIP</span>
+                            <span class="arch-status-tag">Smart Saloon &amp; Retail POS</span>
+                        </div>
+                        <h2 class="arch-title">RC Billing <span class="serif-italic text-crimson">POS</span></h2>
+                        <p class="arch-desc">
+                            A complete portable billing and point-of-sale suite engineered for salons, retail counters,
+                            and service stores. Turn any Android phone into a high-speed GST billing counter and send
+                            instant WhatsApp receipts with zero paper waste.
+                        </p>
+
+                        <div class="arch-specs-grid">
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Mobile POS</span>
+                                <span class="arch-spec-tile__val">Instant counter checkout on Android</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--emerald"
-                                title="Next-Gen Intelligent POS">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <rect x="4" y="3" width="16" height="18" rx="2.5" stroke="currentColor"
-                                            stroke-width="1.8" />
-                                        <path d="M8 7H16M8 10H16M8 13H12" stroke="currentColor" stroke-width="1.6"
-                                            stroke-linecap="round" />
-                                        <rect x="13.5" y="13.5" width="3" height="3" rx="0.6" fill="currentColor" />
-                                        <circle cx="12" cy="18" r="1" fill="currentColor" />
-                                    </svg>
-                                </div>
-                                <span class="card-effect-icon-pod__label">SMART POS</span>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Digital Invoices</span>
+                                <span class="arch-spec-tile__val">One-tap WhatsApp bill delivery</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Business Suite</span>
+                                <span class="arch-spec-tile__val">Live analytics, stock &amp; staff tracking</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Thermal Print</span>
+                                <span class="arch-spec-tile__val">Bluetooth &amp; Wi-Fi printer support</span>
                             </div>
                         </div>
-                        <h3 class="product-card__title">RC Billing</h3>
-                        <p class="product-card__desc">A complete, portable digital billing and point-of-sale application
-                            designed for modern businesses — from salons and retail counters to service stores.
-                            Transform any smartphone into a powerful POS, create bills in seconds, and share digital
-                            invoices instantly through WhatsApp.</p>
 
-                        <div class="detailed-card__features">
-                            <h4>Key Highlights:</h4>
-                            <ul>
-                                <li><strong>Portable Mobile POS:</strong> High-speed counter billing on any smartphone
-                                </li>
-                                <li><strong>Eco-Friendly Digital Invoices:</strong> Instant WhatsApp sharing & zero
-                                    paper waste</li>
-                                <li><strong>Complete Management:</strong> Real-time analytics, inventory, staff &
-                                    expenses</li>
-                                <li><strong>Hardware Agnostic:</strong> Direct Bluetooth & Wi-Fi thermal bill printing
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <button type="button" class="btn btn--details" id="open-rc-billing-modal"
                                 aria-haspopup="dialog">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <line x1="12" y1="16" x2="12" y2="12"></line>
                                     <line x1="12" y1="8" x2="12.01" y2="8"></line>
                                 </svg>
-                                <span>About Product & All 17 Features</span>
+                                <span>Inspect All 17 Features</span>
                             </button>
+                            <a href="https://play.google.com/store/apps/details?id=com.redcatbillingapp&hl=en_IN"
+                                class="btn btn--playstore" target="_blank" rel="noopener noreferrer"
+                                aria-label="Download RC Billing on Google Play">
+                                <span class="playstore-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24">
+                                        <path fill="#00D2FF"
+                                            d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.995.609-1.335z" />
+                                        <path fill="#FFD400"
+                                            d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.188c.839-.476.839-1.978 0-2.454l-3.854-2.188z" />
+                                        <path fill="#FF3A44"
+                                            d="M17.207 15.415L13.792 12 3.609 22.186c.357.309.855.39 1.335.118l12.263-6.889z" />
+                                        <path fill="#00F076"
+                                            d="M17.207 8.585L4.944 1.696c-.48-.272-.978-.191-1.335.118L13.792 12l3.415-3.415z" />
+                                    </svg>
+                                </span>
+                                <span class="playstore-text">
+                                    <span class="playstore-eyebrow">GET IT ON</span>
+                                    <span class="playstore-brand">Google Play</span>
+                                </span>
+                                <span class="playstore-cta-pill" aria-hidden="true">
+                                    <span>Install</span>
+                                </span>
+                            </a>
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20RC%20Billing%20Application"
                                 class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
                                 <span>WhatsApp</span>
                             </a>
                             <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
                                 <span>Call Now</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 2: Safe uR Fin (SOFTWARE) -->
-                <div class="product-card detailed-card" id="safe-ur-fin-card" data-category="software">
+                <!-- 02: Safe uR Fin — Reversed Dark Obsidian-Crimson Split Showcase -->
+                <div class="product-card detailed-card arch-showcase arch-showcase--dark" id="safe-ur-fin-card"
+                    data-category="software">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide carousel__slide--logo active">
                                 <div class="circular-logo-shield">
                                     <div class="circular-logo-shield__glow"
-                                        style="background: radial-gradient(circle, rgba(14, 165, 233, 0.45) 0%, transparent 70%);">
+                                        style="background: radial-gradient(circle, rgba(255, 45, 85, 0.45) 0%, transparent 70%);">
                                     </div>
                                     <div class="circular-logo-shield__ring"
-                                        style="border-color: rgba(14, 165, 233, 0.5);"></div>
+                                        style="border-color: rgba(255, 77, 109, 0.55);"></div>
                                     <img src="images/safe-ur-fin-logo.png" alt="Safe uR Fin Logo"
                                         class="circular-logo-shield__img" loading="lazy">
                                 </div>
@@ -411,84 +540,87 @@
                             </svg>
                         </button>
                     </div>
+
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--software">SOFTWARE</span>
-                                <span class="product-card__badge product-card__badge--vault">EMI Finance Locker</span>
+                        <div class="arch-eyebrow-row">
+                            <span class="arch-num-pill">02 // EMI SECURITY VAULT</span>
+                            <span class="arch-status-tag">Android Device Owner DPC</span>
+                        </div>
+                        <h2 class="arch-title">Safe uR Fin <span class="serif-italic hero-italic-glow">Locker</span>
+                        </h2>
+                        <p class="arch-desc">
+                            Tamper-proof EMI finance protection and remote device control built on Google&rsquo;s Device
+                            Owner DPC architecture. Protect financed smartphones with 24+ remote controls, live GPS
+                            telemetry, SIM lockdown, and offline SMS commands.
+                        </p>
+
+                        <div class="arch-specs-grid">
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">24+ DPC Controls</span>
+                                <span class="arch-spec-tile__val">App, USB, Camera, Call &amp; SIM lock</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--cyan"
-                                title="Quantum Vault & Security Core">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <path d="M12 2L4 6V11.5C4 16.5 7.5 20.2 12 22C16.5 20.2 20 16.5 20 11.5V6L12 2Z"
-                                            stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
-                                        <circle cx="12" cy="10.5" r="2.2" stroke="currentColor" stroke-width="1.5" />
-                                        <path d="M12 13V16.5" stroke="currentColor" stroke-width="1.8"
-                                            stroke-linecap="round" />
-                                    </svg>
-                                </div>
-                                <span class="card-effect-icon-pod__label">QUANTUM VAULT</span>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Real-Time GPS</span>
+                                <span class="arch-spec-tile__val">Live customer device location tracking</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">SIM Telemetry</span>
+                                <span class="arch-spec-tile__val">Carrier status &amp; SIM swap lockdown</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Offline SMS Mode</span>
+                                <span class="arch-spec-tile__val">Lock, unlock &amp; locate without internet</span>
                             </div>
                         </div>
-                        <h3 class="product-card__title">Safe uR Fin</h3>
-                        <p class="product-card__desc">A trusted digital finance locker &amp; remote device security
-                            management platform for smartphone retailers. Protect EMI financing and phone assets with
-                            24+ remote Lock/Unlock controls, real-time GPS location tracking, live SIM telemetry, and
-                            instant offline/online lockdown.</p>
 
-                        <div class="detailed-card__features">
-                            <h4>Key Solutions:</h4>
-                            <ul>
-                                <li><strong>24+ Device Controls (Lock/Unlock):</strong> App, Bluetooth, WiFi, USB,
-                                    Camera, Calls &amp; SIM lock</li>
-                                <li><strong>Real-Time GPS Location:</strong> Automatic live customer location fetching
-                                    &amp; tracking</li>
-                                <li><strong>SIM &amp; Network Telemetry:</strong> Active carrier, phone number display
-                                    &amp; SIM remove lockdown</li>
-                                <li><strong>Offline Remote Features:</strong> Lock, Unlock, Location &amp; Wallpaper via
-                                    SMS/GSM without internet</li>
-                                <li><strong>Quick Actions &amp; EMI Alerts:</strong> One-tap device lock/unlock, payment
-                                    warning buzzer &amp; remote reboot</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <button type="button" class="btn btn--details" id="open-safe-ur-fin-modal"
                                 aria-haspopup="dialog">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <circle cx="12" cy="12" r="10"></circle>
                                     <line x1="12" y1="16" x2="12" y2="12"></line>
                                     <line x1="12" y1="8" x2="12.01" y2="8"></line>
                                 </svg>
-                                <span>About Product &amp; All Security Features</span>
+                                <span>Inspect Security Controls</span>
                             </button>
+                            <a href="https://play.google.com/store/apps/details?id=com.safeurfin.app&hl=en_IN"
+                                class="btn btn--playstore" target="_blank" rel="noopener noreferrer"
+                                aria-label="Download Safe uR Fin on Google Play">
+                                <span class="playstore-icon" aria-hidden="true">
+                                    <svg width="20" height="20" viewBox="0 0 24 24">
+                                        <path fill="#00D2FF"
+                                            d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.995.609-1.335z" />
+                                        <path fill="#FFD400"
+                                            d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.188c.839-.476.839-1.978 0-2.454l-3.854-2.188z" />
+                                        <path fill="#FF3A44"
+                                            d="M17.207 15.415L13.792 12 3.609 22.186c.357.309.855.39 1.335.118l12.263-6.889z" />
+                                        <path fill="#00F076"
+                                            d="M17.207 8.585L4.944 1.696c-.48-.272-.978-.191-1.335.118L13.792 12l3.415-3.415z" />
+                                    </svg>
+                                </span>
+                                <span class="playstore-text">
+                                    <span class="playstore-eyebrow">GET IT ON</span>
+                                    <span class="playstore-brand">Google Play</span>
+                                </span>
+                                <span class="playstore-cta-pill" aria-hidden="true">
+                                    <span>Install</span>
+                                </span>
+                            </a>
                             <a href="https://wa.me/917003482511?text=Hello%20RedCat!%20I%20am%20interested%20in%20Safe%20uR%20Fin%20Device%20Security%20and%20Finance%20Locker."
                                 class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
                                 <span>WhatsApp</span>
                             </a>
                             <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
                                 <span>Call Now</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 1 (HARDWARE) -->
-                <div class="product-card detailed-card" id="hardware-mobiles-card" data-category="hardware">
+                <!-- 03: Refurbished Mobiles — Full-Width Light Studio Split Showcase -->
+                <div class="product-card detailed-card arch-showcase arch-showcase--light-stage"
+                    id="hardware-mobiles-card" data-category="hardware">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide active"><img src="images/refurbished-mobiles.png"
@@ -516,69 +648,52 @@
                             </svg>
                         </button>
                     </div>
+
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--hardware">HARDWARE</span>
-                                <span class="product-card__badge product-card__badge--gold">Bestseller</span>
+                        <div class="arch-eyebrow-row">
+                            <span class="arch-num-pill">03 // HARDWARE SPOTLIGHT</span>
+                            <span class="arch-status-tag">42-Point Lab Certified</span>
+                        </div>
+                        <h2 class="arch-title">Premium <span class="serif-italic text-crimson">Refurbished
+                                Mobiles</span></h2>
+                        <p class="arch-desc">
+                            Flagship smartphones inspected across 42 hardware &amp; diagnostic checkpoints &mdash;
+                            guaranteed cosmetic excellence, verified battery longevity, and 1-year extended support.
+                        </p>
+
+                        <div class="arch-specs-grid">
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Quality Check</span>
+                                <span class="arch-spec-tile__val">42-Point QC Lab Passed</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--violet"
-                                title="Certified 42-Point QC Flagship">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <rect x="6" y="2" width="12" height="20" rx="3" stroke="currentColor"
-                                            stroke-width="1.8" />
-                                        <line x1="10" y1="18.5" x2="14" y2="18.5" stroke="currentColor"
-                                            stroke-width="1.8" stroke-linecap="round" />
-                                        <circle cx="12" cy="5" r="1" fill="currentColor" />
-                                        <path d="M15 9.5L11 13.5L9.5 12" stroke="#10b981" stroke-width="2"
-                                            stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
-                                </div>
-                                <span class="card-effect-icon-pod__label">42-PT QC</span>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Battery Health</span>
+                                <span class="arch-spec-tile__val">Minimum 85%+ Guaranteed</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">Warranty</span>
+                                <span class="arch-spec-tile__val">1-Year Extended Coverage</span>
+                            </div>
+                            <div class="arch-spec-tile">
+                                <span class="arch-spec-tile__label">In The Box</span>
+                                <span class="arch-spec-tile__val">Certified Charger &amp; Data Cable</span>
                             </div>
                         </div>
-                        <h3 class="product-card__title">Premium Refurbished Mobiles</h3>
-                        <p class="product-card__desc">Experience flagship performance at a fraction of the cost. Our
-                            certified refurbished smartphones look and feel brand new, passing a rigorous quality check
-                            process.</p>
 
-                        <div class="detailed-card__features">
-                            <h4>Specifications &amp; Features:</h4>
-                            <ul>
-                                <li><strong>Quality:</strong> 42-Point QC Passed</li>
-                                <li><strong>Battery:</strong> Minimum 85% Health</li>
-                                <li><strong>Warranty:</strong> 1-Year Extended Coverage</li>
-                                <li><strong>Accessories:</strong> Includes Charger &amp; Cable</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20Premium%20Refurbished%20Mobiles"
                                 class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
-                                <span>WhatsApp</span>
+                                <span>Enquire on WhatsApp</span>
                             </a>
                             <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
-                                <span>Call Now</span>
+                                <span>Call +91-7003482511</span>
                             </a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 2 (HARDWARE) -->
-                <div class="product-card detailed-card" id="hardware-audio-card" data-category="hardware">
+                <!-- 04: True Wireless Earbuds — Horizontal Compact Showcase -->
+                <div class="product-card detailed-card arch-compact" id="hardware-audio-card" data-category="hardware">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide active"><img src="images/earbuds.png" alt="Wireless Earbuds 1"
@@ -607,66 +722,45 @@
                         </button>
                     </div>
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--hardware">HARDWARE</span>
-                                <span class="product-card__badge product-card__badge--trending">New Arrival</span>
+                        <div>
+                            <div class="arch-eyebrow-row">
+                                <span class="arch-num-pill">04 // AUDIO TECH</span>
+                                <span class="arch-status-tag">New Arrival</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--rose"
-                                title="Hi-Res Studio Audio & ANC">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <path d="M4 12V9C4 5.5 7.5 2.5 12 2.5C16.5 2.5 20 5.5 20 9V12"
-                                            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                                        <rect x="3" y="11" width="4.5" height="8" rx="2" fill="currentColor" />
-                                        <rect x="16.5" y="11" width="4.5" height="8" rx="2" fill="currentColor" />
-                                        <path d="M9 13V16M12 11V18M15 13V16" stroke="currentColor" stroke-width="1.5"
-                                            stroke-linecap="round" />
-                                    </svg>
+                            <h3 class="arch-title">True Wireless Earbuds</h3>
+                            <p class="arch-desc">Active Noise Cancellation paired with 11mm dynamic drivers for deep
+                                bass
+                                and clear calls.</p>
+                            <div class="arch-specs-grid">
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Acoustic</span>
+                                    <span class="arch-spec-tile__val">Active Noise Cancelling</span>
                                 </div>
-                                <span class="card-effect-icon-pod__label">HI-RES AUDIO</span>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Playback</span>
+                                    <span class="arch-spec-tile__val">30 Hours Total Battery</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Rating</span>
+                                    <span class="arch-spec-tile__val">IPX4 Splash Resistant</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Drivers</span>
+                                    <span class="arch-spec-tile__val">11mm Dynamic Bass</span>
+                                </div>
                             </div>
                         </div>
-                        <h3 class="product-card__title">True Wireless Earbuds</h3>
-                        <p class="product-card__desc">Immerse yourself in crystal-clear audio with Active Noise
-                            Cancellation and deep bass response. Engineered for all-day comfort.</p>
-
-                        <div class="detailed-card__features">
-                            <h4>Specifications &amp; Features:</h4>
-                            <ul>
-                                <li><strong>Audio:</strong> Active Noise Cancelling (ANC)</li>
-                                <li><strong>Playback:</strong> 30 Hours Battery Life</li>
-                                <li><strong>Protection:</strong> IPX4 Water Resistant</li>
-                                <li><strong>Drivers:</strong> 11mm Dynamic Drivers</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20True%20Wireless%20Earbuds"
-                                class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
-                                <span>WhatsApp</span>
-                            </a>
-                            <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
-                                <span>Call Now</span>
-                            </a>
+                                class="btn btn--whatsapp" target="_blank"><span>WhatsApp</span></a>
+                            <a href="tel:+917003482511" class="btn btn--call"><span>Call Now</span></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 3 (HARDWARE) -->
-                <div class="product-card detailed-card" id="hardware-headphones-card" data-category="hardware">
+                <!-- 05: Studio Headphones — Horizontal Compact Showcase -->
+                <div class="product-card detailed-card arch-compact" id="hardware-headphones-card"
+                    data-category="hardware">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide active"><img src="images/headphones.png"
@@ -695,64 +789,44 @@
                         </button>
                     </div>
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--hardware">HARDWARE</span>
-                                <span class="product-card__badge product-card__badge--popular">Popular</span>
+                        <div>
+                            <div class="arch-eyebrow-row">
+                                <span class="arch-num-pill">05 // STUDIO PRO</span>
+                                <span class="arch-status-tag">Popular</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--amber"
-                                title="Audiophile Neodymium Acoustic Master">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8" />
-                                        <path d="M12 7V17M7 12H17" stroke="currentColor" stroke-width="1.5"
-                                            stroke-linecap="round" />
-                                        <circle cx="12" cy="12" r="3" fill="currentColor" />
-                                    </svg>
+                            <h3 class="arch-title">Studio Headphones</h3>
+                            <p class="arch-desc">Over-ear acoustic isolation with plush memory foam cushions and 40mm
+                                Neodymium drivers.</p>
+                            <div class="arch-specs-grid">
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Isolation</span>
+                                    <span class="arch-spec-tile__val">Closed-Back Over-Ear</span>
                                 </div>
-                                <span class="card-effect-icon-pod__label">STUDIO PRO</span>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Comfort</span>
+                                    <span class="arch-spec-tile__val">Plush Memory Foam</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Drivers</span>
+                                    <span class="arch-spec-tile__val">40mm Neodymium</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Dual Mode</span>
+                                    <span class="arch-spec-tile__val">Bluetooth 5.3 + Wired</span>
+                                </div>
                             </div>
                         </div>
-                        <h3 class="product-card__title">Studio Headphones</h3>
-                        <p class="product-card__desc">Studio-grade over-ear headphones with premium drivers and
-                            exceptional noise isolation. Perfect for audiophiles and professionals.</p>
-
-                        <div class="detailed-card__features">
-                            <h4>Specifications &amp; Features:</h4>
-                            <ul>
-                                <li><strong>Isolation:</strong> Over-Ear Closed Back</li>
-                                <li><strong>Comfort:</strong> Plush Memory Foam Cushions</li>
-                                <li><strong>Drivers:</strong> 40mm Neodymium</li>
-                                <li><strong>Connectivity:</strong> Bluetooth 5.3 &amp; Wired</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20Studio%20Headphones"
-                                class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
-                                <span>WhatsApp</span>
-                            </a>
-                            <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
-                                <span>Call Now</span>
-                            </a>
+                                class="btn btn--whatsapp" target="_blank"><span>WhatsApp</span></a>
+                            <a href="tel:+917003482511" class="btn btn--call"><span>Call Now</span></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 4 (HARDWARE) -->
-                <div class="product-card detailed-card" id="hardware-speakers-card" data-category="hardware">
+                <!-- 06: Portable Speaker — Horizontal Compact Showcase -->
+                <div class="product-card detailed-card arch-compact" id="hardware-speakers-card"
+                    data-category="hardware">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide active"><img src="images/speakers.png" alt="Bluetooth Speaker"
@@ -781,65 +855,44 @@
                         </button>
                     </div>
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--hardware">HARDWARE</span>
-                                <span class="product-card__badge product-card__badge--trending">Trending</span>
+                        <div>
+                            <div class="arch-eyebrow-row">
+                                <span class="arch-num-pill">06 // SOUND SYSTEMS</span>
+                                <span class="arch-status-tag">Trending</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--orange"
-                                title="360° Omnidirectional Bass Surround">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <rect x="5" y="3" width="14" height="18" rx="3.5" stroke="currentColor"
-                                            stroke-width="1.8" />
-                                        <circle cx="12" cy="13" r="4" stroke="currentColor" stroke-width="1.6" />
-                                        <circle cx="12" cy="13" r="1.5" fill="currentColor" />
-                                        <circle cx="12" cy="6.5" r="1.2" fill="currentColor" />
-                                    </svg>
+                            <h3 class="arch-title">Portable Speaker</h3>
+                            <p class="arch-desc">Rugged waterproof Bluetooth speaker engineered for rich 360&deg; indoor
+                                and outdoor projection.</p>
+                            <div class="arch-specs-grid">
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Acoustics</span>
+                                    <span class="arch-spec-tile__val">360&deg; Surround Audio</span>
                                 </div>
-                                <span class="card-effect-icon-pod__label">360° BASS</span>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Protection</span>
+                                    <span class="arch-spec-tile__val">IP67 Water &amp; Dustproof</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Runtime</span>
+                                    <span class="arch-spec-tile__val">20 Hours Playback</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Sync</span>
+                                    <span class="arch-spec-tile__val">Multi-Speaker Pairing</span>
+                                </div>
                             </div>
                         </div>
-                        <h3 class="product-card__title">Portable Speaker</h3>
-                        <p class="product-card__desc">Take the party anywhere with our rugged, waterproof Bluetooth
-                            speaker delivering 360° immersive surround sound.</p>
-
-                        <div class="detailed-card__features">
-                            <h4>Specifications &amp; Features:</h4>
-                            <ul>
-                                <li><strong>Sound:</strong> 360° Surround Audio</li>
-                                <li><strong>Durability:</strong> IP67 Waterproof &amp; Dustproof</li>
-                                <li><strong>Battery:</strong> 20 Hours Playback</li>
-                                <li><strong>Pairing:</strong> Multi-speaker Sync</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20Portable%20Speakers"
-                                class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
-                                <span>WhatsApp</span>
-                            </a>
-                            <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
-                                <span>Call Now</span>
-                            </a>
+                                class="btn btn--whatsapp" target="_blank"><span>WhatsApp</span></a>
+                            <a href="tel:+917003482511" class="btn btn--call"><span>Call Now</span></a>
                         </div>
                     </div>
                 </div>
 
-                <!-- Product 5 (HARDWARE) -->
-                <div class="product-card detailed-card" id="hardware-watches-card" data-category="hardware">
+                <!-- 07: Smart Watches — Horizontal Compact Showcase -->
+                <div class="product-card detailed-card arch-compact" id="hardware-watches-card"
+                    data-category="hardware">
                     <div class="product-card__carousel" data-carousel>
                         <div class="carousel__track">
                             <div class="carousel__slide active"><img src="images/smart-watches.png" alt="Smart Watch"
@@ -868,60 +921,37 @@
                         </button>
                     </div>
                     <div class="product-card__body">
-                        <div class="card-ultra-header">
-                            <div class="card-ultra-badges">
-                                <span class="category-pill-tag category-pill-tag--hardware">HARDWARE</span>
-                                <span class="product-card__badge product-card__badge--gold">Bestseller</span>
+                        <div>
+                            <div class="arch-eyebrow-row">
+                                <span class="arch-num-pill">07 // WEARABLES</span>
+                                <span class="arch-status-tag">Bestseller</span>
                             </div>
-                            <div class="card-effect-icon-pod card-effect-icon-pod--teal"
-                                title="Bio-Metric Pulse & AMOLED Matrix">
-                                <div class="card-effect-icon-pod__halo"></div>
-                                <div class="card-effect-icon-pod__ring"></div>
-                                <div class="card-effect-icon-pod__core">
-                                    <svg viewBox="0 0 24 24" fill="none">
-                                        <rect x="5.5" y="5.5" width="13" height="13" rx="4" stroke="currentColor"
-                                            stroke-width="1.8" />
-                                        <path d="M8 2.5H16M8 21.5H16" stroke="currentColor" stroke-width="2"
-                                            stroke-linecap="round" />
-                                        <path d="M8 12H10L11 9.5L13 14.5L14 12H16" stroke="#10b981" stroke-width="1.5"
-                                            stroke-linecap="round" stroke-linejoin="round" />
-                                    </svg>
+                            <h3 class="arch-title">Smart Watches</h3>
+                            <p class="arch-desc">Always-on AMOLED smartwatch with continuous wellness metrics and
+                                multi-day battery life.</p>
+                            <div class="arch-specs-grid">
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Display</span>
+                                    <span class="arch-spec-tile__val">Always-on AMOLED Matrix</span>
                                 </div>
-                                <span class="card-effect-icon-pod__label">BIO-PULSE</span>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Sensors</span>
+                                    <span class="arch-spec-tile__val">Heart Rate, SpO2 &amp; Sleep</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">OS Support</span>
+                                    <span class="arch-spec-tile__val">iOS &amp; Android Compatible</span>
+                                </div>
+                                <div class="arch-spec-tile">
+                                    <span class="arch-spec-tile__label">Battery</span>
+                                    <span class="arch-spec-tile__val">Up to 14 Days Typical Use</span>
+                                </div>
                             </div>
                         </div>
-                        <h3 class="product-card__title">Smart Watches</h3>
-                        <p class="product-card__desc">Stay connected and track your health with our premium
-                            feature-packed smartwatches. Sleek design meets ultimate functionality.</p>
-
-                        <div class="detailed-card__features">
-                            <h4>Specifications &amp; Features:</h4>
-                            <ul>
-                                <li><strong>Display:</strong> Always-on AMOLED display</li>
-                                <li><strong>Sensors:</strong> Heart Rate, SpO2, Sleep Tracking</li>
-                                <li><strong>Compatibility:</strong> iOS &amp; Android Supported</li>
-                                <li><strong>Battery:</strong> Up to 14 days on typical use</li>
-                            </ul>
-                        </div>
-
-                        <div class="detailed-card__actions">
+                        <div class="arch-action-bar">
                             <a href="https://wa.me/917003482511?text=I'm%20interested%20in%20Smart%20Watches"
-                                class="btn btn--whatsapp" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51h-.57c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347zM12.002 0C5.378 0 0 5.373 0 12c0 2.128.555 4.194 1.611 6.012L.425 24l6.126-1.606C8.307 23.447 10.128 24 12.002 24c6.623 0 12-5.373 12-12s-5.377-12-12-12zm0 21.996c-1.8 0-3.565-.483-5.111-1.398l-.367-.217-3.799.996.996-3.704-.239-.379C2.483 15.656 1.996 13.847 1.996 12c0-5.518 4.49-10.005 10.006-10.005 5.515 0 10.003 4.487 10.003 10.005s-4.486 10.004-10.003 10.004z" />
-                                </svg>
-                                WhatsApp
-                            </a>
-                            <a href="tel:+917003482511" class="btn btn--call">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
-                                    </path>
-                                </svg>
-                                Call Now
-                            </a>
+                                class="btn btn--whatsapp" target="_blank"><span>WhatsApp</span></a>
+                            <a href="tel:+917003482511" class="btn btn--call"><span>Call Now</span></a>
                         </div>
                     </div>
                 </div>
@@ -929,9 +959,10 @@
             </div>
 
             <!-- Custom Software & Doorbell Knock Banner -->
-            <div class="bell-knock-card animate-reveal" style="max-width: 900px; margin: 40px auto 0; --delay: 0.2s;">
+            <div class="bell-knock-card animate-reveal" style="max-width: 960px; margin: 48px auto 0; --delay: 0.2s;">
                 <div class="bell-knock-badge">// CUSTOM SOFTWARE STUDIO</div>
-                <h3 class="bell-knock-title">Need a Custom Software Solution?</h3>
+                <h3 class="bell-knock-title">Need a Custom <span class="serif-italic hero-italic-glow">Software
+                        Solution?</span></h3>
                 <p class="bell-knock-desc">
                     Knock our digital doorbell below to connect directly with our chief solution architects on WhatsApp
                     for POS applications, web software, or cloud integrations.
@@ -963,30 +994,64 @@
         </div>
     </div>
 
-    <!-- ===== FOOTER SECTION ===== -->
-    <footer class="footer" id="footer">
-        <div class="footer__overlay"></div>
-        <div class="container">
-            <div class="footer__main animate-reveal">
-                <!-- Branding -->
-                <div class="footer__brand">
-                    <a href="index.html" class="footer__logo" aria-label="Red Cat Technology Home">
-                        <img src="images/logo-white.png" alt="Red Cat Technology" class="footer__logo-img">
+    <!-- ===== OBSIDIAN-CRIMSON SAAS FOOTER ===== -->
+    <footer class="footer saas-footer" id="footer">
+        <div class="container" style="max-width: var(--container-max); width: 100%;">
+            <div class="saas-footer-cta">
+                <div>
+                    <span class="saas-footer-cta__eyebrow">// PARTNER WITH REDCAT TECHNOLOGIES</span>
+                    <h3 class="saas-footer-cta__title">Build &amp; Scale with <span
+                            class="serif-italic hero-italic-glow">Confidence.</span></h3>
+                </div>
+                <div class="saas-footer-cta__actions">
+                    <a href="https://wa.me/917003482511?text=Hello%20RedCat%20Team%2C%20I%20would%20like%20to%20discuss%20a%20business%20partnership"
+                        target="_blank" rel="noopener noreferrer" class="btn btn--crimson-glow">
+                        <span>WhatsApp Sales Desk</span>
                     </a>
-                    <p class="footer__tagline">You are the centre of innovation</p>
+                    <a href="#all-products" class="btn btn--dark-glass">
+                        <span>Browse All Products</span>
+                    </a>
+                </div>
+            </div>
 
+            <div class="saas-footer-grid">
+                <div class="saas-footer-brand">
+                    <a href="index.html" class="footer__logo" aria-label="RedCat Technologies Home">
+                        <img src="images/logo-white.png" alt="RedCat Technologies" class="footer__logo-img">
+                    </a>
+                    <p>
+                        You are the centre of innovation. RedCat Technologies Product Private Limited builds Google
+                        DPC EMI protection, portable GST POS billing, and 42-Point QC hardware.
+                    </p>
+                    <div class="saas-footer-apps">
+                        <a href="https://play.google.com/store/apps/details?id=com.safeurfin.app&amp;hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="saas-footer-app-chip">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M3.61 1.814L13.793 12 3.61 22.186a1.47 1.47 0 0 1-.61-1.2V3.014c0-.508.248-.956.61-1.2zM14.854 13.061l2.806 2.806-11.09 6.321 8.284-9.127zm3.88-3.88l2.742 1.563c.704.402.704 1.11 0 1.512l-2.742 1.563-3.12-3.12 3.12-3.12zM6.57 1.812l11.09 6.321-2.806 2.806-8.284-9.127z" />
+                            </svg>
+                            <span>Safe uR Fin</span>
+                        </a>
+                        <a href="https://play.google.com/store/apps/details?id=com.redcatbillingapp&amp;hl=en_IN"
+                            target="_blank" rel="noopener noreferrer" class="saas-footer-app-chip">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path
+                                    d="M3.61 1.814L13.793 12 3.61 22.186a1.47 1.47 0 0 1-.61-1.2V3.014c0-.508.248-.956.61-1.2zM14.854 13.061l2.806 2.806-11.09 6.321 8.284-9.127zm3.88-3.88l2.742 1.563c.704.402.704 1.11 0 1.512l-2.742 1.563-3.12-3.12 3.12-3.12zM6.57 1.812l11.09 6.321-2.806 2.806-8.284-9.127z" />
+                            </svg>
+                            <span>RC Billing POS</span>
+                        </a>
+                    </div>
                     <div class="footer__socials">
                         <a href="https://www.facebook.com/profile.php?id=61594427063868" target="_blank"
-                            rel="noopener noreferrer" class="footer__social-link footer__social-link--facebook"
-                            aria-label="Facebook">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            rel="noopener noreferrer" class="footer__social-link" aria-label="Facebook">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
                             </svg>
                         </a>
                         <a href="https://www.youtube.com/@RedcatTechnologies" target="_blank" rel="noopener noreferrer"
-                            class="footer__social-link footer__social-link--youtube" aria-label="YouTube">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            class="footer__social-link" aria-label="YouTube">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path
                                     d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
@@ -996,9 +1061,8 @@
                             </svg>
                         </a>
                         <a href="https://www.linkedin.com/company/redcat-technologies-product-pvt-ltd/posts/"
-                            target="_blank" rel="noopener noreferrer"
-                            class="footer__social-link footer__social-link--linkedin" aria-label="LinkedIn">
-                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="LinkedIn">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                                 <path
                                     d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
@@ -1010,39 +1074,50 @@
                     </div>
                 </div>
 
-                <!-- Quick Links -->
-                <div class="footer__nav">
-                    <h4 class="footer__nav-title">Quick Links</h4>
-                    <ul class="footer__nav-list">
-                        <li><a href="index.html#home" class="footer__nav-link">Home</a></li>
-                        <li><a href="about.html" class="footer__nav-link">About Us</a></li>
-                        <li><a href="products.html" class="footer__nav-link">Products</a></li>
-                        <li><a href="about.html#leadership" class="footer__nav-link" id="footer-management-link">Management</a></li>
-                        <li><a href="privacy-policy.html" class="footer__nav-link">Privacy Policy</a></li>
-                        <li><a href="index.html#contact" class="footer__nav-link">Contact Us</a></li>
+                <div>
+                    <h4 class="saas-footer-col-title">Platform &amp; Products</h4>
+                    <ul class="saas-footer-links">
+                        <li><a href="#safe-ur-fin-card">Safe uR Fin EMI Locker</a></li>
+                        <li><a href="#rc-billing-card">RC Billing Smart POS</a></li>
+                        <li><a href="index.html#dpc-security">Device Owner DPC Security</a></li>
+                        <li><a href="#hardware-mobiles-card">42-Pt QC Mobiles</a></li>
+                        <li><a href="#hardware-audio-card">ANC Earbuds &amp; Audio</a></li>
+                        <li><a href="#bell-knock-btn-products">Custom Software Studio</a></li>
                     </ul>
                 </div>
 
-                <!-- Connect with Us -->
-                <div class="footer__contact">
-                    <h4 class="footer__contact-title">Connect with Us</h4>
-                    <div class="footer__contact-list">
+                <div>
+                    <h4 class="saas-footer-col-title">Company</h4>
+                    <ul class="saas-footer-links">
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="about.html">About Us &amp; Story</a></li>
+                        <li><a href="about.html#leadership" id="footer-management-link">Leadership Team</a></li>
+                        <li><a href="index.html#focus">Our Core Focus</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="index.html#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="saas-footer-col-title">Connect With Us</h4>
+                    <div class="saas-footer-contact-card">
                         <div class="footer__contact-item">
                             <div class="footer__contact-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
                                     <circle cx="12" cy="10" r="3"></circle>
                                 </svg>
                             </div>
                             <div class="footer__contact-text">
-                                <span class="footer__contact-label">Address</span>
-                                <span class="footer__contact-value">3rd Floor, Musafir Cafe Building, Ramkrishna Pally, Mondal Ganthi VIP Road, Kaikhali, Kolkata- 700052.</span>
+                                <span class="footer__contact-label">Headquarters</span>
+                                <span class="footer__contact-value">3rd Floor, Musafir Cafe Building, Ramkrishna Pally,
+                                    Mondal Ganthi VIP Road, Kaikhali, Kolkata- 700052.</span>
                             </div>
                         </div>
                         <div class="footer__contact-item">
                             <div class="footer__contact-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <path
                                         d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
@@ -1050,14 +1125,13 @@
                                 </svg>
                             </div>
                             <div class="footer__contact-text">
-                                <span class="footer__contact-label">Phone</span>
-                                <a href="tel:+917003482511" class="footer__contact-value footer__nav-link"
-                                    style="padding:0; display:inline-block;">+91-7003482511</a>
+                                <span class="footer__contact-label">Direct Hotline (24/7)</span>
+                                <a href="tel:+917003482511">+91-7003482511</a>
                             </div>
                         </div>
                         <div class="footer__contact-item">
                             <div class="footer__contact-icon">
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                     <path
                                         d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
@@ -1066,23 +1140,27 @@
                                 </svg>
                             </div>
                             <div class="footer__contact-text">
-                                <span class="footer__contact-label">Email</span>
-                                <a href="mailto:sales@rtppl.in" class="footer__nav-link"
-                                    style="padding:0; font-size: 0.95rem; display:block;">sales@rtppl.in</a>
-                                <a href="mailto:redcattechnologyindia@gmail.com" class="footer__nav-link"
-                                    style="padding:0; font-size: 0.88rem; display:block; word-break: break-all;">redcattechnologyindia@gmail.com</a>
+                                <span class="footer__contact-label">Official Email</span>
+                                <a href="mailto:sales@rtppl.in" style="display:block;">sales@rtppl.in</a>
+                                <a href="mailto:redcattechnologyindia@gmail.com"
+                                    style="display:block; word-break: break-all; font-size:0.8rem;">redcattechnologyindia@gmail.com</a>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="footer__bottom">
-                <div class="footer__divider"></div>
-                <div class="footer__bottom-inner">
-                    <p class="footer__copyright">@2026 RedCat Technologies Product Private Limited. All Rights Reserved.</p>
-                    <div class="footer__legal">
-                        <a href="privacy-policy.html" class="footer__legal-link">Privacy Policy</a>
+            <div class="saas-footer-bottom">
+                <p class="saas-footer-copy">&copy; 2026 RedCat Technologies Product Private Limited. All Rights
+                    Reserved.</p>
+                <div class="saas-footer-status-row">
+                    <span class="saas-footer-status">
+                        <span class="saas-footer-status-dot"></span>
+                        <span>ALL SYSTEMS OPERATIONAL</span>
+                    </span>
+                    <div class="saas-footer-legal-links">
+                        <a href="privacy-policy.html">Privacy Policy</a>
+                        <a href="index.html#contact">Support</a>
                     </div>
                 </div>
             </div>
@@ -1517,6 +1595,35 @@
                     Ready to digitize your counter? Contact our team for an interactive live demo.
                 </div>
                 <div class="rc-modal__footer-cta">
+                    <a href="https://play.google.com/store/apps/details?id=com.redcatbillingapp&hl=en_IN"
+                        class="btn btn--playstore" target="_blank" rel="noopener noreferrer"
+                        aria-label="Download RC Billing on Google Play">
+                        <span class="playstore-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                <path fill="#00D2FF"
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.995.609-1.335z" />
+                                <path fill="#FFD400"
+                                    d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.188c.839-.476.839-1.978 0-2.454l-3.854-2.188z" />
+                                <path fill="#FF3A44"
+                                    d="M17.207 15.415L13.792 12 3.609 22.186c.357.309.855.39 1.335.118l12.263-6.889z" />
+                                <path fill="#00F076"
+                                    d="M17.207 8.585L4.944 1.696c-.48-.272-.978-.191-1.335.118L13.792 12l3.415-3.415z" />
+                            </svg>
+                        </span>
+                        <span class="playstore-text">
+                            <span class="playstore-eyebrow">GET IT ON</span>
+                            <span class="playstore-brand">Google Play</span>
+                        </span>
+                        <span class="playstore-cta-pill" aria-hidden="true">
+                            <span>Install</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                        </span>
+                    </a>
                     <a href="https://wa.me/917003482511?text=Hello%2C%20I%20want%20a%20free%20demo%20of%20RC%20Billing%20Application"
                         class="btn btn--whatsapp" target="_blank">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -2336,6 +2443,35 @@
                     Protect your store's mobile financing today with Safe uR Fin. Schedule a personalized retailer demo.
                 </div>
                 <div class="rc-modal__footer-cta">
+                    <a href="https://play.google.com/store/apps/details?id=com.safeurfin.app&hl=en_IN"
+                        class="btn btn--playstore" target="_blank" rel="noopener noreferrer"
+                        aria-label="Download Safe uR Fin on Google Play">
+                        <span class="playstore-icon" aria-hidden="true">
+                            <svg width="18" height="18" viewBox="0 0 24 24">
+                                <path fill="#00D2FF"
+                                    d="M3.609 1.814L13.792 12 3.61 22.186a1.75 1.75 0 0 1-.61-1.335V3.149c0-.517.224-.995.609-1.335z" />
+                                <path fill="#FFD400"
+                                    d="M17.207 8.585L13.792 12l3.415 3.415 3.854-2.188c.839-.476.839-1.978 0-2.454l-3.854-2.188z" />
+                                <path fill="#FF3A44"
+                                    d="M17.207 15.415L13.792 12 3.609 22.186c.357.309.855.39 1.335.118l12.263-6.889z" />
+                                <path fill="#00F076"
+                                    d="M17.207 8.585L4.944 1.696c-.48-.272-.978-.191-1.335.118L13.792 12l3.415-3.415z" />
+                            </svg>
+                        </span>
+                        <span class="playstore-text">
+                            <span class="playstore-eyebrow">GET IT ON</span>
+                            <span class="playstore-brand">Google Play</span>
+                        </span>
+                        <span class="playstore-cta-pill" aria-hidden="true">
+                            <span>Install</span>
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                        </span>
+                    </a>
                     <a href="https://wa.me/917003482511?text=Hello%2C%20I%20want%20a%20free%20demo%20of%20Safe%20uR%20Fin%20Finance%20Locker"
                         class="btn btn--whatsapp" target="_blank">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -2358,7 +2494,7 @@
         </div>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=20261217-r20"></script>
 </body>
 
 </html>

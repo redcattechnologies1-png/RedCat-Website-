@@ -26,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let lastScroll = 0;
 
     const handleScroll = () => {
+        if (!header) return;
         const currentScroll = window.scrollY;
 
         if (currentScroll > 20) {
@@ -40,20 +41,31 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('scroll', handleScroll, { passive: true });
 
     // ─── MOBILE MENU TOGGLE ───
-    navToggle.addEventListener('click', () => {
-        navToggle.classList.toggle('active');
-        navMenu.classList.toggle('open');
-        document.body.style.overflow = navMenu.classList.contains('open') ? 'hidden' : '';
-    });
-
-    // Close menu on link click
-    navLinks.forEach(link => {
-        link.addEventListener('click', () => {
-            navToggle.classList.remove('active');
-            navMenu.classList.remove('open');
-            document.body.style.overflow = '';
+    if (navToggle && navMenu) {
+        navToggle.addEventListener('click', () => {
+            navToggle.classList.toggle('active');
+            navMenu.classList.toggle('open');
+            document.body.style.overflow = navMenu.classList.contains('open') ? 'hidden' : '';
         });
-    });
+
+        // Close menu on link click
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Clear mobile drawer lock if viewport widens past drawer breakpoint
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 1080 && navMenu.classList.contains('open')) {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        });
+    }
 
     // ─── ACTIVE NAV LINK ON SCROLL ───
     const sections = document.querySelectorAll('section[id]');
@@ -408,7 +420,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Keyboard navigation
     document.addEventListener('keydown', (e) => {
-        if (!aboutModal.classList.contains('active')) return;
+        if (!aboutModal || !aboutModal.classList.contains('active')) return;
         if (e.key === 'Escape') closeModal();
         if (e.key === 'ArrowLeft') openModal((currentModalIndex - 1 + totalCards) % totalCards);
         if (e.key === 'ArrowRight') openModal((currentModalIndex + 1) % totalCards);
@@ -649,12 +661,18 @@ document.addEventListener('DOMContentLoaded', () => {
         const teamModalBackdrop = document.getElementById('team-modal-backdrop');
 
         // Modal DOM elements
+        const teamModalContainer = document.getElementById('team-modal-container');
         const viewImg = document.getElementById('tm-img');
         const viewName = document.getElementById('tm-name');
         const viewRole = document.getElementById('tm-role');
         const viewBio = document.getElementById('tm-bio');
         const viewExp = document.getElementById('tm-exp');
         const viewEmail = document.getElementById('tm-email');
+        const viewEmailText = document.getElementById('tm-email-text');
+        const viewQuoteBox = document.getElementById('tm-quote-box');
+        const viewQuote = document.getElementById('tm-quote');
+        const viewHighlightsBox = document.getElementById('tm-highlights-box');
+        const viewHighlights = document.getElementById('tm-highlights');
 
         const closeTeamModal = () => {
             teamModal.classList.remove('active');
@@ -668,8 +686,11 @@ document.addEventListener('DOMContentLoaded', () => {
             const roleEl = card.querySelector('.team-card__role');
 
             const fullData = card.querySelector('.team-card__full-data');
+            const roleSubtitleEl = fullData ? fullData.querySelector('.role-subtitle') : null;
             const bioEl = fullData ? fullData.querySelector('.bio') : card.querySelector('.team-card__brief');
             const expEl = fullData ? fullData.querySelector('.exp') : null;
+            const highlightsEl = fullData ? fullData.querySelector('.highlights') : null;
+            const quoteEl = fullData ? fullData.querySelector('.quote') : null;
             const contactEl = fullData ? fullData.querySelector('.contact') : null;
 
             // Populate modal
@@ -678,14 +699,40 @@ document.addEventListener('DOMContentLoaded', () => {
                 viewImg.alt = imgEl.alt || 'Team Profile';
             }
             if (viewName && nameEl) viewName.textContent = nameEl.textContent.trim();
-            if (viewRole && roleEl) viewRole.textContent = roleEl.textContent.trim();
+            if (viewRole) {
+                viewRole.textContent = (roleSubtitleEl || roleEl)?.textContent.trim() || '';
+            }
             if (viewBio && bioEl) viewBio.innerHTML = bioEl.innerHTML;
             if (viewExp && expEl) viewExp.innerHTML = expEl.innerHTML;
+
+            if (viewQuoteBox && viewQuote) {
+                if (quoteEl && quoteEl.textContent.trim()) {
+                    viewQuote.textContent = `“${quoteEl.textContent.trim()}”`;
+                    viewQuoteBox.style.display = '';
+                } else {
+                    viewQuoteBox.style.display = 'none';
+                }
+            }
+
+            if (viewHighlightsBox && viewHighlights) {
+                if (highlightsEl && highlightsEl.innerHTML.trim()) {
+                    viewHighlights.innerHTML = highlightsEl.innerHTML;
+                    viewHighlightsBox.style.display = '';
+                } else {
+                    viewHighlightsBox.style.display = 'none';
+                }
+            }
+
             if (viewEmail && contactEl) {
                 const email = contactEl.textContent.trim();
-                viewEmail.textContent = email;
+                if (viewEmailText) viewEmailText.textContent = email;
+                else viewEmail.textContent = email;
                 viewEmail.href = `mailto:${email}`;
             }
+
+            if (teamModalContainer) teamModalContainer.scrollTop = 0;
+            const teamModalContent = teamModal.querySelector('.team-modal__content');
+            if (teamModalContent) teamModalContent.scrollTop = 0;
 
             // Show modal
             teamModal.classList.add('active');
@@ -813,44 +860,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // ─── SMOOTH SCROLL TO LEADERSHIP / MANAGEMENT SECTION IF HASH IN URL ───
-    const handleLeadershipHash = () => {
-        const hash = window.location.hash;
-        if (hash === '#leadership' || hash === '#team' || hash === '#management') {
-            const targetSection = document.getElementById('leadership') || document.getElementById('team');
-            if (targetSection) {
-                setTimeout(() => {
-                    targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                }, 150);
-            }
-        }
-    };
-    window.addEventListener('DOMContentLoaded', handleLeadershipHash);
-    window.addEventListener('hashchange', handleLeadershipHash);
-
-    // ─── CATEGORY FILTER TABS (ALL / SOFTWARE / HARDWARE) ───
+    // ─── CATEGORY FILTER TABS & QUICK SHORTCUT PILLS (UNIFIED) ───
     const categoryTabs = document.querySelectorAll('.category-tab-btn');
     const productGridCards = document.querySelectorAll('.products-grid .product-card');
-
-    categoryTabs.forEach(tab => {
-        tab.addEventListener('click', () => {
-            const filter = tab.getAttribute('data-filter');
-            categoryTabs.forEach(t => t.classList.remove('active'));
-            tab.classList.add('active');
-
-            productGridCards.forEach(card => {
-                const cardCat = card.getAttribute('data-category');
-                if (filter === 'all' || cardCat === filter) {
-                    card.style.display = '';
-                    card.style.opacity = '1';
-                } else {
-                    card.style.display = 'none';
-                }
-            });
-        });
-    });
-
-    // ─── PREMIUM QUICK SHORTCUT PILLS (INSTANT NAVIGATION & SPOTLIGHT) ───
     const shortcutPills = document.querySelectorAll('.shortcut-pill');
 
     shortcutPills.forEach(pill => {
@@ -861,10 +873,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (targetId === 'all') {
                 categoryTabs.forEach(t => t.classList.toggle('active', t.getAttribute('data-filter') === 'all'));
-                productGridCards.forEach(card => {
-                    card.style.display = '';
-                    card.style.opacity = '1';
-                });
+                productGridCards.forEach(card => card.classList.remove('is-filtered-out'));
                 const allSec = document.getElementById('all-products');
                 if (allSec) allSec.scrollIntoView({ behavior: 'smooth', block: 'start' });
                 return;
@@ -872,26 +881,19 @@ document.addEventListener('DOMContentLoaded', () => {
 
             const targetCard = document.getElementById(targetId);
             if (targetCard) {
-                // Ensure card category is shown if hidden
                 const cat = targetCard.getAttribute('data-category');
                 if (cat) {
                     categoryTabs.forEach(t => t.classList.toggle('active', t.getAttribute('data-filter') === cat));
                     productGridCards.forEach(card => {
                         const cardCat = card.getAttribute('data-category');
-                        card.style.display = (cardCat === cat) ? '' : 'none';
-                        card.style.opacity = '1';
+                        card.classList.toggle('is-filtered-out', cardCat !== cat);
                     });
                 } else {
-                    productGridCards.forEach(card => {
-                        card.style.display = '';
-                        card.style.opacity = '1';
-                    });
+                    productGridCards.forEach(card => card.classList.remove('is-filtered-out'));
                 }
 
-                // Smooth scroll to card
-                targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                targetCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
 
-                // Highlight card
                 targetCard.classList.remove('shortcut-focused');
                 void targetCard.offsetWidth;
                 targetCard.classList.add('shortcut-focused');
@@ -911,7 +913,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let heroSliderInterval;
 
         const updateHeroSlider = (index) => {
-            heroCurrentSlide = index;
+            heroCurrentSlide = (index + totalHeroSlides) % totalHeroSlides;
             heroSliderTrack.style.transform = `translateX(-${heroCurrentSlide * 100}%)`;
             heroDots.forEach((d, i) => {
                 d.classList.toggle('active', i === heroCurrentSlide);
@@ -919,8 +921,7 @@ document.addEventListener('DOMContentLoaded', () => {
         };
 
         const nextHeroSlide = () => {
-            const nextIndex = (heroCurrentSlide + 1) % totalHeroSlides;
-            updateHeroSlider(nextIndex);
+            updateHeroSlider(heroCurrentSlide + 1);
         };
 
         const startHeroAutoSlide = () => {
@@ -938,6 +939,18 @@ document.addEventListener('DOMContentLoaded', () => {
         if (heroSliderContainer) {
             heroSliderContainer.addEventListener('mouseenter', () => clearInterval(heroSliderInterval));
             heroSliderContainer.addEventListener('mouseleave', () => startHeroAutoSlide());
+
+            let heroTouchStartX = 0;
+            heroSliderContainer.addEventListener('touchstart', (e) => {
+                heroTouchStartX = e.changedTouches[0].screenX;
+            }, { passive: true });
+            heroSliderContainer.addEventListener('touchend', (e) => {
+                const diff = heroTouchStartX - e.changedTouches[0].screenX;
+                if (Math.abs(diff) > 40) {
+                    updateHeroSlider(diff > 0 ? heroCurrentSlide + 1 : heroCurrentSlide - 1);
+                    startHeroAutoSlide();
+                }
+            }, { passive: true });
         }
 
         // Start auto-swiping
@@ -1006,6 +1019,26 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
+    // ─── SAAS MULTI-SCREEN STRIP SWITCHER ───
+    const saasScreenTabs = document.querySelectorAll('.saas-screen-tab');
+    const saasScreenPanels = document.querySelectorAll('[data-screens-panel]');
+    if (saasScreenTabs.length && saasScreenPanels.length) {
+        saasScreenTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const target = tab.getAttribute('data-screens-target');
+                saasScreenTabs.forEach(t => {
+                    const isActive = t === tab;
+                    t.classList.toggle('active', isActive);
+                    t.setAttribute('aria-selected', isActive ? 'true' : 'false');
+                });
+                saasScreenPanels.forEach(panel => {
+                    const show = panel.getAttribute('data-screens-panel') === target;
+                    panel.classList.toggle('is-hidden', !show);
+                });
+            });
+        });
+    }
+
     // ─── CO-DEVELOPMENT STEP CARDS INTERACTIVITY ───
     const codevCards = document.querySelectorAll('.codev-step-card');
     codevCards.forEach(card => {
@@ -1068,17 +1101,17 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 3. Manual Step Controls (Scroll nudges)
+    // 3. Manual Step Controls (Scroll nudges on track wrappers)
     if (marqueePrev && trackRow1 && trackRow2) {
         marqueePrev.addEventListener('click', () => {
-            trackRow1.scrollBy({ left: -320, behavior: 'smooth' });
-            trackRow2.scrollBy({ left: 320, behavior: 'smooth' });
+            trackRow1.parentElement?.scrollBy({ left: -320, behavior: 'smooth' });
+            trackRow2.parentElement?.scrollBy({ left: -320, behavior: 'smooth' });
         });
     }
     if (marqueeNext && trackRow1 && trackRow2) {
         marqueeNext.addEventListener('click', () => {
-            trackRow1.scrollBy({ left: 320, behavior: 'smooth' });
-            trackRow2.scrollBy({ left: -320, behavior: 'smooth' });
+            trackRow1.parentElement?.scrollBy({ left: 320, behavior: 'smooth' });
+            trackRow2.parentElement?.scrollBy({ left: 320, behavior: 'smooth' });
         });
     }
 
@@ -1200,7 +1233,12 @@ document.addEventListener('DOMContentLoaded', () => {
             if (reviewToast) {
                 const toastText = reviewToast.querySelector('.toast-text');
                 if (toastText) {
-                    toastText.innerHTML = `<strong>Thank you, ${name}!</strong><span>Your verified feedback was received and is under quick validation.</span>`;
+                    toastText.replaceChildren();
+                    const titleEl = document.createElement('strong');
+                    titleEl.textContent = `Thank you, ${name}!`;
+                    const msgEl = document.createElement('span');
+                    msgEl.textContent = 'Your verified feedback was received and is under quick validation.';
+                    toastText.append(titleEl, msgEl);
                 }
                 reviewToast.classList.add('show');
                 setTimeout(() => {
@@ -1266,7 +1304,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (targetUrl.origin === window.location.origin && currentFile === targetFile && targetUrl.hash) {
                     targetHash = targetUrl.hash;
                 }
-            } catch (_) {}
+            } catch (_) { }
         }
 
         if (targetHash) {
@@ -1311,6 +1349,97 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('load', checkAndScrollHash);
     window.addEventListener('hashchange', checkAndScrollHash);
     setTimeout(checkAndScrollHash, 100);
+
+    // ─── SAAS HEADER MEGA-MENU & APP POPOVER INTERACTIONS ───
+    const megaItems = document.querySelectorAll('.nav__item--mega');
+    const appDropdown = document.getElementById('saas-app-dropdown');
+    const appDropdownBtn = document.getElementById('saas-app-btn');
+
+    const closeAllHeaderDropdowns = (except = null) => {
+        megaItems.forEach(item => {
+            if (item !== except) item.classList.remove('is-open');
+        });
+        if (appDropdown && appDropdown !== except) {
+            appDropdown.classList.remove('is-open');
+        }
+    };
+
+    megaItems.forEach(item => {
+        const trigger = item.querySelector('.saas-mega-trigger');
+        if (!trigger) return;
+        trigger.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const willOpen = !item.classList.contains('is-open');
+            closeAllHeaderDropdowns(willOpen ? item : null);
+            item.classList.toggle('is-open', willOpen);
+            trigger.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        });
+    });
+
+    if (appDropdown && appDropdownBtn) {
+        appDropdownBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const willOpen = !appDropdown.classList.contains('is-open');
+            closeAllHeaderDropdowns(willOpen ? appDropdown : null);
+            appDropdown.classList.toggle('is-open', willOpen);
+            appDropdownBtn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+        });
+    }
+
+    document.querySelectorAll('.saas-mega-item, .saas-mega-text-link, .saas-mega-feature-cta, .saas-app-link, .saas-mobile-cta a').forEach(link => {
+        link.addEventListener('click', () => {
+            closeAllHeaderDropdowns();
+            if (navToggle && navMenu) {
+                navToggle.classList.remove('active');
+                navMenu.classList.remove('open');
+                document.body.style.overflow = '';
+            }
+        });
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.saas-header')) {
+            closeAllHeaderDropdowns();
+        }
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            closeAllHeaderDropdowns();
+        }
+    });
+
+    // ─── BORDERLESS 3D REDCAT LOGO CLICK PULSE + GLOBAL SECTION 3D SWIPING WATERMARKS ───
+    const heroEmblemBtn = document.getElementById('redcat-3d-trigger');
+    if (heroEmblemBtn) {
+        heroEmblemBtn.addEventListener('click', () => {
+            heroEmblemBtn.classList.remove('is-clicked');
+            void heroEmblemBtn.offsetWidth;
+            heroEmblemBtn.classList.add('is-clicked');
+            setTimeout(() => heroEmblemBtn.classList.remove('is-clicked'), 900);
+        });
+    }
+
+    const allSections = document.querySelectorAll('main > section, body > section:not(#home)');
+    allSections.forEach((sec, idx) => {
+        if (sec.querySelector('.redcat-section-watermark')) return;
+        const wm = document.createElement('div');
+        const isDark = sec.classList.contains('saas-hero') ||
+            sec.classList.contains('mv-section') ||
+            sec.classList.contains('hp-ecosystem-saas');
+        wm.className = 'redcat-section-watermark ' +
+            (idx % 2 === 0 ? 'redcat-section-watermark--left' : 'redcat-section-watermark--right') +
+            (isDark ? ' redcat-section-watermark--dark' : '');
+        wm.setAttribute('aria-hidden', 'true');
+        const img = document.createElement('img');
+        img.src = 'images/redcat-3d-emblem.jpg';
+        img.alt = '';
+        img.loading = 'lazy';
+        wm.appendChild(img);
+        sec.prepend(wm);
+    });
 
 });
 
