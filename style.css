@@ -12970,6 +12970,158 @@ footer > .container {
     }
 }
 
+/* ===== REDCAT REVO FREE GIFT TAG & BONUS STRIP ===== */
+.revo-free-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 13px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(245, 158, 11, 0.18));
+    border: 1px solid rgba(52, 211, 153, 0.55);
+    color: #a7f3d0;
+    font-family: var(--font-mono, monospace);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    box-shadow: 0 4px 16px rgba(16, 185, 129, 0.22);
+    width: fit-content;
+}
+
+.revo-free-pill__dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #34d399;
+    box-shadow: 0 0 8px #34d399;
+    flex-shrink: 0;
+}
+
+.revo-free-pill--light {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(245, 158, 11, 0.12));
+    border-color: rgba(5, 150, 105, 0.45);
+    color: #065f46;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.14);
+}
+
+.revo-free-pill--light .revo-free-pill__dot {
+    background: #10b981;
+    box-shadow: 0 0 6px rgba(16, 185, 129, 0.65);
+}
+
+.revo-bonus-strip {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin: 16px 0 20px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: linear-gradient(135deg, rgba(15, 23, 42, 0.78), rgba(6, 78, 59, 0.28));
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+}
+
+.revo-bonus-strip--light {
+    background: linear-gradient(135deg, rgba(236, 253, 245, 0.95), rgba(240, 253, 250, 0.9));
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    box-shadow: 0 6px 18px rgba(16, 185, 129, 0.08);
+}
+
+.revo-bonus-strip__logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    flex-shrink: 0;
+}
+
+.revo-bonus-strip__body {
+    flex: 1;
+    min-width: 0;
+}
+
+.revo-bonus-strip__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.revo-bonus-strip__badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #10b981;
+    color: #022c22;
+    font-size: 0.68rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.revo-bonus-strip__title {
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.revo-bonus-strip--light .revo-bonus-strip__title {
+    color: #0f172a;
+}
+
+.revo-bonus-strip__desc {
+    font-size: 0.82rem;
+    line-height: 1.48;
+    color: #cbd5e1;
+    margin: 0 0 8px;
+}
+
+.revo-bonus-strip--light .revo-bonus-strip__desc {
+    color: #334155;
+}
+
+.revo-feature-mini-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.revo-mini-chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 9px;
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(52, 211, 153, 0.28);
+    color: #d1fae5;
+}
+
+.revo-bonus-strip--light .revo-mini-chip {
+    background: rgba(16, 185, 129, 0.1);
+    border-color: rgba(5, 150, 105, 0.28);
+    color: #065f46;
+}
+
+@media (max-width: 600px) {
+    .revo-bonus-strip {
+        flex-direction: column;
+        gap: 10px;
+        padding: 12px 14px;
+    }
+
+    .revo-bonus-strip__logo {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
 
 
 
